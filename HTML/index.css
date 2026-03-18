@@ -1,0 +1,57 @@
+/*universal selector (*) */
+
+*{
+    /* colour: blue ;*/
+}
+
+/*tag selector */
+h1{
+    color: blue;
+}
+
+/*class selector (.)*/
+
+.a {
+    color: greenyellow;
+}
+
+/*id selector (#)*/
+#b {
+    color: purple;
+}
+
+/*group selector */
+h1
+h2
+h3 {
+color: rebeccapurple;
+}
+
+/*desceendant selector */
+div p {
+color: rosybrown;
+border: 1px solid black;
+}
+
+/* Child selector > */
+div > p {
+  color: red;
+  font-weight: 700;
+  border: 2px solid yellow;
+}
+
+/* pseudo classes : */
+li:nth-child(2) {
+  color: red;
+  font-size: 32px;
+}
+
+/* pseudo Elements :: */
+#s::after {
+  content: "First meet of css";
+}
+#s::first-letter {
+  font-size: 32px;
+  color: red;
+}
+

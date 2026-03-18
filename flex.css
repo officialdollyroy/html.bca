@@ -1,0 +1,39 @@
+.flexcontainer {
+    border: 4ppx solid blue;
+    display: flex;
+    height: 30px;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.flexitem{
+    background-color: hotpink;
+    color: white;
+    height: 20px%;
+    width: 40px;
+border: 3px solid black
+}
+/* media quries */
+/*mobile are 576 px or below*/
+/*tab are 577 px to 768 px*/
+/*small screens 769px to 992px*/
+/*medium screens 993px to 1200px*/
+/*large screens 1201px and above*/
+
+@media (
+    max-width: 576px
+)
+{ .flex container: {flex-direction: column;};
+   }
+
+   /* for tab*/
+   @media (
+    min-width: 577px;
+    max-width: 768px
+   )
+   { .flex container: {flex-direction: column;};
+      }
+.flexitem {
+    background-color: hotpink;
+}
